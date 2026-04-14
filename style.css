@@ -112,7 +112,7 @@ display: flex;
 align-items: center;
 }
 
-.project-managment{
+.project-managment , .work-together{
     background-color: white;
     height: 760px;
     display: flex;
@@ -120,7 +120,7 @@ align-items: center;
     align-items: center;
 }
 
-.project-managment h2 , .project-managment p{
+.project-managment h2 , .project-managment p , .work-together h2 , .work-together p{
     color: #212529;
     z-index: 2;
     position: relative;
@@ -141,9 +141,10 @@ align-items: center;
     position: relative;   
 }
 
-.project-managment .container{
+.project-managment .container , .work-together .container{
     display: flex;
     align-items: center;
+    gap: 60px;
 }
 
 .project-managment .text-block{
