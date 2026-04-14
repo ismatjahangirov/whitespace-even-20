@@ -120,7 +120,7 @@ align-items: center;
     align-items: center;
 }
 
-.project-managment h2 , .project-managment p , .work-together h2 , .work-together p{
+.project-managment h2 , .project-managment p , .work-together h2 , .work-together p, .choose-plan h2 , .choose-plan p{
     color: #212529;
     z-index: 2;
     position: relative;
@@ -138,7 +138,8 @@ align-items: center;
 }
 
 .heading{
-    position: relative;   
+    position: relative;  
+    width: max-content; 
 }
 
 .project-managment .container , .work-together .container{
@@ -157,4 +158,123 @@ align-items: center;
     width: 748px;
     height: 547px;
     background-color: skyblue;
+}
+
+.choose-plan{
+    background-color: white;
+    height: 1272px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choose-plan h2 , .choose-plan p{
+    text-align: center;
+    max-width: 979px;
+}
+
+.choose-plan .text-block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.choose-plan .free , .choose-plan .organization{
+    width: 472px;
+    height: 634px;
+    border-radius: 10px;
+    border: 1px solid #FFE492;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    padding: 40px;
+    gap: 25px;
+}
+
+.choose-plan .price{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.choose-plan .free .price span:nth-child(1), .choose-plan .organization .price span:nth-child(1){
+    font-size: 24px;
+    color: #212529;
+    font-weight: 700;
+}
+
+.choose-plan .free .price span:nth-child(2), .choose-plan .organization .price span:nth-child(2){
+    font-size: 36px;
+    color: #212529;
+    font-weight: 800;
+}
+.choose-plan .free .price span:nth-child(3), .choose-plan .organization .price span:nth-child(3){
+    font-size: 18px;
+    color: #212529;
+    font-weight: 600;
+}
+
+.choose-plan ul  {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.choose-plan .free button, .choose-plan .organization button{
+    width: 166px;
+    height: 51px;
+    background-color: transparent;
+    border: 1px solid #FFE492;
+    border-radius: 8px;
+}
+
+.subscriptions{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.choose-plan .personal{
+    width: 472px;
+    height: 761px;
+    background-color: #043873;
+    border-radius: 10px;
+    padding: 80px 44px;
+    display: flex;
+    flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+.choose-plan .personal .price span:nth-child(1){
+    font-size: 24px;
+    color: white;
+    font-weight: 700;
+}
+
+.choose-plan .personal .price span:nth-child(2){
+    font-size: 36px;
+    color: #FFE492;
+    font-weight: 800;
+}
+.choose-plan .personal .price span:nth-child(3){
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+}
+
+.personal li{
+    color: white;
+}
+
+.personal button{
+    background-color: #4f9cf9;
+    color: white;
+    width: 166px;
+    height: 51px;
+    border: 0;
+    border-radius: 8px;
+
 }
